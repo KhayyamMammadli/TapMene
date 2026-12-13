@@ -1,0 +1,10 @@
+# Security & privacy
+- Supabase auth Google/Apple/passwordless OTP, SDK token refresh, PKCE/deep links and redirect allowlist. No service-role secret on mobile/admin browser. SecureStore for mobile session, logout device-specific, revoke when needed. OTP 6 digit, expiry/resend throttle, anti-enumeration and rate limits; verify configuration.
+- Every API authorizes actor and object. RLS tests incl anon/user A/user B/moderator, storage policies, blocked actors, race accept/reject, duplicate offer, replay. Admin RBAC/MFA, audit immutable, least privilege, no raw tokens in logs.
+- HTTPS, CORS allowlist, DTO validation, rate limit (IP+account+operation), CSRF for cookie admin auth, no secrets in source. Public repo: .env ignored, only example placeholders. Redact logs, no PII in analytics; secret rotation.
+- Upload only selected files via OS picker/camera. Validate MIME by content, size, dimensions, compression, strip EXIF/GPS unless explicit, quarantine risk, signed private URL, scan and moderate. No blanket photo permission, background location, contacts, SMS, microphone. 
+- UGC report/block/hide, risk filtering of text/media, manual queue, snapshot with restricted access, disciplinary action/reason/audit. Support contact & high risk triage. Deny illegal goods, weapons, drugs, counterfeit/stolen, exploitative content, scam, private data; exact policy reviewed pre-release.
+- Blocking mutual message and offer prevention, check at write in transaction, privacy read receipts and online status; hide telephone/email default. Warn scams; app does not guarantee trade/payment; never request external payments.
+- Account deletion in app + public HTTPS web request, reauth, confirm, cancel where applicable, revoke sessions & Apple tokens as needed, cascade/anonymize consistent with documented purpose/retention, storage cleanup and confirmation via email; legal retention verified, no indefinite hidden PII.
+- Separate dev/stage/prod and least privilege projects, backup/restore, alert on abuse/errors/push failures, incident procedure. No live mutation or paid resources until approved.
+
