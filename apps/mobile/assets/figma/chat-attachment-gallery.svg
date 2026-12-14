@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="photograph">
+<path id="Vector" d="M4.00001 1H22C23.6569 1 25 2.34315 25 4V22C25 23.6569 23.6569 25 22 25H4.00001C2.34316 25 1.00001 23.6569 1.00001 22V4C1.00001 2.34315 2.34316 1 4.00001 1Z" stroke-width="2" stroke-linejoin="round" stroke="#147C65"/>
+<g id="sun">
+<path id="Vector_2" d="M20.5 8C20.5 9.38071 19.3807 10.5 18 10.5C16.6193 10.5 15.5 9.38071 15.5 8C15.5 6.61929 16.6193 5.5 18 5.5C19.3807 5.5 20.5 6.61929 20.5 8Z" stroke-width="2" stroke="#147C65"/>
+</g>
+<g id="mountains">
+<path id="Vector_3" d="M1.00001 20L9.00001 11L16 19L20 15L25 20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#147C65"/>
+</g>
+</g>
+</svg>

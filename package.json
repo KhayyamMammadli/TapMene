@@ -1,0 +1,21 @@
+{
+  "name": "tapmene",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "npm@11.16.0",
+  "engines": {
+    "node": "24.24.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "node --test tests/*.test.mjs && npm run test --workspaces --if-present"
+  },
+  "devDependencies": {
+    "supabase": "3.6.0"
+  }
+}

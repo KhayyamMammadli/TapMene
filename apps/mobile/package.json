@@ -1,0 +1,48 @@
+{
+  "name": "@tapmene/mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@expo-google-fonts/inter": "0.4.3",
+    "@react-navigation/native": "7.5.3",
+    "@react-navigation/native-stack": "7.21.2",
+    "@supabase/supabase-js": "2.120.0",
+    "expo": "58.1.3",
+    "expo-apple-authentication": "~58.0.3",
+    "expo-constants": "~58.0.16",
+    "expo-crypto": "~58.0.9",
+    "expo-dev-client": "~58.0.23",
+    "expo-font": "~58.0.12",
+    "expo-image-picker": "~58.0.10",
+    "expo-linking": "~58.0.17",
+    "expo-secure-store": "~58.0.4",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.6",
+    "expo-web-browser": "~58.1.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-nitro-google-signin": "2.3.1",
+    "react-native-nitro-modules": "0.37.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0",
+    "react-native-url-polyfill": "2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "^58.0.4",
+    "react-native-svg-transformer": "1.5.3",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "generate:icon": "swift scripts/render-app-icon.swift assets/figma/app-icon-source.png assets/figma/app-icon.png",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "private": true
+}

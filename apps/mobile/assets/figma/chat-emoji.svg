@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="19.875" height="19.875" viewBox="0 0 19.875 19.875" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="smiling-face">
+<path id="Vector" d="M18.875 9.9375C18.875 14.8735 14.8735 18.875 9.9375 18.875C5.00146 18.875 1 14.8735 1 9.9375C1 5.00146 5.00146 1 9.9375 1C14.8735 1 18.875 5.00146 18.875 9.9375Z" stroke-width="2" stroke="#147C65"/>
+<g id="eyes">
+<path id="Vector_2" d="M6.5 7.1875V8.5625" stroke-width="2" stroke-linecap="round" stroke="#147C65"/>
+<path id="Vector_3" d="M13.375 7.1875V8.5625" stroke-width="2" stroke-linecap="round" stroke="#147C65"/>
+</g>
+<path id="smile" d="M5.8125 12C7.1875 15.4375 12.6875 15.4375 14.0625 12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#147C65"/>
+</g>
+</svg>

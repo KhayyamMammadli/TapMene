@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "TapMənə",
+    "slug": "tapmene",
+    "icon": "./assets/figma/app-icon.png",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/figma/app-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "plugins": [
+      "expo-splash-screen"
+    ]
+  }
+}

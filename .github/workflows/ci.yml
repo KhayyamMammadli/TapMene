@@ -1,0 +1,36 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npx expo export --platform android --output-dir ../../dist/mobile-android
+        working-directory: apps/mobile
+
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npx supabase start --exclude postgres-meta,edge-runtime,studio > /tmp/tapmene-supabase-start.log 2>&1
+      - run: npx supabase test db
+      - run: npx supabase db advisors --type security --fail-on warn
